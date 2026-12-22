@@ -129,8 +129,8 @@ VITE_APP_EMAILJS_RECIEVER=your@email.com
 
 - Visit [EmailJS](https://emailjs.com "EmailJS") Website.
 - Log in to your account or sign up if necessary.
-- Access the section for email templates or integration.
-- Locate the template you want to use and copy its Template ID.
+- Access the section related to email templates or integration.
+- Locate the template you want to use and copy the Template ID associated with your account.
 
 7. ### EmailJS Public Key (Replace VITE_APP_EMAILJS_KEY):
 
@@ -267,3 +267,10 @@ You can also give this repository a star to show more people and they can use th
 
 <br />
 <p align="right">(<a href="#readme-top">back to top</a>)</p>
+
+---
+
+## My other projects
+
+- [GitIQ](https://gitiq.gitiq.workers.dev) — Free GitHub Profile Analyzer: developer score (0–100), profile roast, README generator, 26 tools, and a data blog on GitHub optimization.
+- [CreditLens](https://github.com/Vinayak-ux-g/CreditLens) — End-to-end credit-risk analytics pipeline: Python, SQL, ML scorecard, interactive dashboards.
